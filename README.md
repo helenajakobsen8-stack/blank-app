@@ -1,19 +1,17 @@
-# 🎈 Blank app template
+import streamlit as st
 
-A simple Streamlit app template for you to modify!
+st.title("Velkommen til min app!")
+st.write("Hej, jeg stiller lige et par spørgsmål 😊")
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+navn = st.text_input("Hvad hedder du?")
+alder = st.text_input("Hvor gammel er du?")
+følelse = st.text_input("Hvordan har du det?")
+lyst = st.text_input("Er der noget, du har lyst til lige nu?")
 
-### How to run it on your own machine
+if navn and alder and følelse and lyst:
+    st.write("Hej", navn + "!")
+    st.write("Du er", alder, "år gammel, og du føler dig", følelse + ".")
+    st.write("Du har lyst til:", lyst + ".")
 
-1. Install the requirements
-
-   ```
-   $ pip install -r requirements.txt
-   ```
-
-2. Run the app
-
-   ```
-   $ streamlit run streamlit_app.py
-   ```
+    if følelse == "trist":
+        st.write("Det er helt okay at være trist. Jeg håber, du snart får det bedre 💙")
