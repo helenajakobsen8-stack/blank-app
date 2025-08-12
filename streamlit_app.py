@@ -17,5 +17,5 @@ if navn and alder and højde and følelse and lyst:
         st.write("Det er helt okay at være trist. Jeg håber, du snart får det bedre ")
 
 if st.button("Gå videre til næste side"):
-    st.switch_page("pages/next_page.py")
+    st.switch_page("next_page")
 
